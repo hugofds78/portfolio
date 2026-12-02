@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Hugo FERNANDES DA SILVA - Contact</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html" target="_blank">Accueil</a></li>
+          <li><a href="projects.html" target="_blank">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Mes Contacts</h1>
+
+      <h3>Voici mes coordonnées</h3>
+
+      <ul>
+        <li>
+          <strong><u>Adresse</u></strong> : Avenue des Champs-Élysées, 75008
+          Paris
+        </li>
+        <li>
+          <strong><u>Téléphone</u></strong> : +33 6 08 37 35 86
+        </li>
+        <li>
+          <strong><u>Email</u></strong> : hugofds78@gmail.com
+        </li>
+      </ul>
+
+      <section>
+        <h3>Formulaire de contact</h3>
+        <p>
+          Si vous souhaitez me contacter, veuillez remplir le formulaire
+          ci-dessous :
+        </p>
+
+        <form action="#" method="get">
+          <label for="nom">Nom :</label><br />
+          <input type="text" id="nom" name="nom" required /><br /><br />
+
+          <label for="prenom">Prénom :</label><br />
+          <input type="text" id="prenom" name="prenom" required /><br /><br />
+
+          <label for="email">Email :</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="sujet1">Vous me contactez concernant :</label><br />
+          <input type="checkbox" id="sujet1" name="sujet" required />
+          <label for="sujet1">Un projet</label><br />
+          <input type="checkbox" id="sujet2" name="sujet" required />
+          <label for="sujet2">Une collaboration</label><br />
+          <input type="checkbox" id="sujet3" name="sujet" required />
+          <label for="sujet3">Autre</label><br /><br />
+
+          <label for="sujet4">Vous êtes :</label><br />
+          <input
+            type="radio"
+            id="sujet4"
+            name="sujet"
+            value="particulier"
+            required
+          />
+          <label for="sujet4">Un particulier</label><br />
+          <input
+            type="radio"
+            id="sujet5"
+            name="sujet"
+            value="professionnel"
+            required
+          />
+          <label for="sujet5">Un professionnel</label><br />
+          <input type="radio" id="sujet6" name="sujet" value="autre" required />
+          <label for="sujet6">Autre</label><br />
+          <br />
+
+          <label for="message">Message :</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            cols="35"
+            required
+          ></textarea
+          ><br />
+
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
+    </main>
+
+    <br /><br />
+    <a href="index.html">Retour à l'accueil</a>
+
+    <br />
+    <br /><button
+      onclick="alert('Bienvenue sur la page de contact de mon Portfolio !')"
+    >
+      Cliquez ici pour en savoir plus
+    </button>
+    <footer>
+      <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
+    </footer>
+  </body>
+</html>
