@@ -1,7 +1,5 @@
 * {
     box-sizing: border-box;
-    margin: 1;
-    padding: 1;
 }
 
 :root {
@@ -48,27 +46,22 @@ tr:nth-child(even) {
     background-color: #F4F8FC;
 }
 
-header {
-    background-color: var(--couleur-header);
-    padding: 20px;
+.navbar {
+    padding: 15px 20px;
+    border-bottom: 3px solid var(--couleur-header);
 }
 
-header h1 {
-    color: white;
+.navbar-brand {
+    color: var(--couleur-principale);
+    font-weight: bold;
 }
 
-nav ul {
-    list-style: none;
+.nav-link {
+    color: var(--couleur-texte);
 }
 
-nav li {
-    display: inline-block;
-    margin-right: 20px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
+.nav-link:hover {
+    color: var(--couleur-secondaire);
 }
 
 main {
@@ -84,17 +77,4 @@ main {
 
 .projet h3 {
     margin-top: 0;
-}
-
-button {
-    background-color: var(--couleur-header);
-    color: white;
-    border: none;
-    padding: 10px 24px;
-    border-radius: 6px;
-    font-size: 18px;
-}
-
-button:hover {
-    background-color: var(--couleur-secondaire);
 }
