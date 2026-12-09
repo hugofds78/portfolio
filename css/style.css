@@ -93,6 +93,7 @@ main {
 
 .presentation img {
   width: 200px;
+  border-radius: 10px;
 }
 
 .presentation p {
@@ -150,6 +151,7 @@ h2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 30px;
+  align-items: start;
 }
 
 .coordonnees,
@@ -160,13 +162,75 @@ h2 {
   padding: 20px;
 }
 
+footer {
+  background-color: var(--couleur-header);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+footer p {
+  margin: 0;
+}
+
+.btn-solid.theme-primary {
+  background-color: var(--couleur-secondaire);
+  border-color: var(--couleur-secondaire);
+  color: white;
+}
+
+.btn-solid.theme-primary:hover {
+  background-color: var(--couleur-principale);
+  border-color: var(--couleur-principale);
+}
+
+.page-active {
+  color: var(--couleur-principale);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+main a {
+  color: var(--couleur-secondaire);
+}
+
+main a:hover {
+  color: var(--couleur-principale);
+}
+
 @media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
   .presentation {
     flex-direction: column;
     align-items: flex-start;
+    gap: 20px;
   }
 
   .contact-grid {
     grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 15px;
   }
 }
