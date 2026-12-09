@@ -42,35 +42,41 @@
       </nav>
     </header>
 
-    <main>
+    <main class="container py-5">
       <h1>Bienvenue sur mon Portfolio</h1>
 
-      <p>
-        Je m'appelle <strong>Hugo FERNANDES DA SILVA</strong>, <br />J'ai
-        <i>17 ans</i> et voici mon <u>Portfolio</u>.
-      </p>
-      <img src="assets/image_index.avif" alt="Photo de profil" width="200px" />
+      <div class="presentation">
+        <img src="assets/image_index.avif" alt="Illustration de présentation" />
 
-      <h3>Menu</h3>
-
-      <ol>
-        <li>Présentation</li>
-        <li>Mon Parcours</li>
-      </ol>
-
-      <h3>Présentation</h3>
-
-      <ul>
-        <li>Nom : FERNANDES DA SILVA</li>
-        <li>Prénom : Hugo</li>
-        <li>Âge : 17 ans</li>
-        <li>Ville : Paris</li>
-        <li>Passions : Programmation, Jeux vidéo, Musique</li>
-        <li>Langues parlées : Français, Anglais, Espagnol</li>
-      </ul>
-
+        <p>
+          Je m'appelle <strong>Hugo FERNANDES DA SILVA</strong>. Je suis
+          étudiant en Bachelor Intelligence Artificielle.
+        </p>
+      </div>
       <section>
-        <h3>Mon Parcours</h3>
+        <h2>Sommaire</h2>
+
+        <ol>
+          <li><a href="#presentation">Présentation</a></li>
+          <li><a href="#parcours">Mon parcours</a></li>
+        </ol>
+      </section>
+
+      <section id="presentation">
+        <h2>Présentation</h2>
+
+        <ul>
+          <li>Nom : FERNANDES DA SILVA</li>
+          <li>Prénom : Hugo</li>
+          <li>Âge : 17 ans</li>
+          <li>Ville : Paris</li>
+          <li>Passions : Programmation, Jeux vidéo, Musique</li>
+          <li>Langues parlées : Français, Anglais, Espagnol</li>
+        </ul>
+      </section>
+
+      <section id="parcours">
+        <h2>Mon parcours</h2>
         <table>
           <thead>
             <tr>
@@ -95,17 +101,11 @@
           </tbody>
         </table>
       </section>
+      <a href="projects.html" class="btn-solid theme-primary">
+        Voir mes projets
+      </a>
     </main>
 
-    <br />
-    <a href="projects.html" target="_blank">Voir mes projets</a>
-    <br />
-    <br />
-    <button
-      onclick="alert('Bienvenue sur la page d\'accueil de mon Portfolio !')"
-    >
-      Cliquez ici pour en savoir plus
-    </button>
     <footer>
       <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
     </footer>
