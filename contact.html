@@ -43,87 +43,88 @@
     </header>
 
     <main class="container py-5">
-      <h1>Mes Contacts</h1>
+      <h1>Contact</h1>
 
-      <h3>Voici mes coordonnées</h3>
+      <div class="contact-grid">
+        <section class="coordonnees">
+          <h2>Mes coordonnées</h2>
 
-      <ul>
-        <li>
-          <strong><u>Adresse</u></strong> : Avenue des Champs-Élysées, 75008
-          Paris
-        </li>
-        <li>
-          <strong><u>Téléphone</u></strong> : +33 6 08 37 35 86
-        </li>
-        <li>
-          <strong><u>Email</u></strong> : hugofds78@gmail.com
-        </li>
-      </ul>
+          <p>
+            Vous pouvez me contacter et retrouver mes projets grâce aux liens
+            suivants.
+          </p>
 
-      <section>
-        <h3>Formulaire de contact</h3>
-        <p>
-          Si vous souhaitez me contacter, veuillez remplir le formulaire
-          ci-dessous :
-        </p>
+          <ul>
+            <li><strong>Localisation :</strong> Paris, France</li>
 
-        <form action="#" method="get" class="d-flex flex-column gap-5">
-          <div class="form-field">
-            <label for="nom" class="form-label">Nom :</label>
-            <input
-              type="text"
-              class="form-control"
-              id="nom"
-              name="nom"
-              required
-            />
-          </div>
+            <li>
+              <strong>Email :</strong>
+              <a href="mailto:hugofds78@gmail.com"> hugofds78@gmail.com </a>
+            </li>
 
-          <div class="form-field">
-            <label for="prenom" class="form-label">Prénom :</label>
-            <input
-              type="text"
-              class="form-control"
-              id="prenom"
-              name="prenom"
-              required
-            />
-          </div>
+            <li>
+              <strong>GitHub :</strong>
+              <a
+                href="https://github.com/hugofds78"
+                target="_blank"
+                rel="noopener"
+              >
+                Mon profil GitHub
+              </a>
+            </li>
+          </ul>
+        </section>
 
-          <div class="form-field">
-            <label for="email" class="form-label">Email :</label>
-            <input
-              type="email"
-              class="form-control"
-              id="email"
-              name="email"
-              required
-            />
-          </div>
+        <section class="formulaire-contact">
+          <h2>Formulaire de contact</h2>
 
-          <div class="form-field">
-            <label for="message" class="form-label">Message :</label>
-            <textarea
-              class="form-control"
-              id="message"
-              name="message"
-              rows="4"
-              required
-            ></textarea>
-          </div>
+          <p>Vous pouvez tester le formulaire ci-dessous.</p>
 
-          <button type="submit" class="btn-solid theme-primary align-self-end">
-            Envoyer
-          </button>
-        </form>
-      </section>
+          <form class="d-flex flex-column gap-3">
+            <div class="form-field">
+              <label for="nom" class="form-label">Nom :</label>
+              <input type="text" class="form-control" id="nom" required />
+            </div>
+
+            <div class="form-field">
+              <label for="prenom" class="form-label">Prénom :</label>
+              <input type="text" class="form-control" id="prenom" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email" class="form-label">Email :</label>
+              <input type="email" class="form-control" id="email" required />
+            </div>
+
+            <div class="form-field">
+              <label for="message" class="form-label">Message :</label>
+              <textarea
+                class="form-control"
+                id="message"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <p>
+              Ce formulaire est une démonstration et ne transmet pas de message.
+            </p>
+
+            <button
+              type="submit"
+              class="btn-solid theme-primary align-self-end"
+            >
+              Envoyer
+            </button>
+          </form>
+        </section>
+      </div>
+
+      <a href="index.html" class="btn-solid theme-primary">
+        Retour à l'accueil
+      </a>
     </main>
 
-    <br /><br />
-    <a href="index.html">Retour à l'accueil</a>
-
-    <br />
-    <br />
     <footer>
       <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
     </footer>
