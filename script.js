@@ -7,10 +7,10 @@ function afficherCompetences() {
   liste.classList.toggle("masque");
 
   if (visible === false) {
-    bouton.textContent = "Masquer mes compétences";
+    bouton.textContent = "Masquer les détails";
     visible = true;
   } else {
-    bouton.textContent = "Afficher mes compétences";
+    bouton.textContent = "En savoir plus sur mes compétences";
     visible = false;
   }
 }

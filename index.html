@@ -13,13 +13,15 @@
   <body>
     <header>
       <nav class="navbar md:navbar-expand bg-1">
-        <a class="navbar-brand" href="index.html"> Hugo Fernandes Da Silva </a>
-
+        <a class="navbar-brand" href="index.html">
+          HFDS<span class="logo-point">.</span>
+        </a>
         <button
           class="btn-icon navbar-toggler"
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#menu"
+          aria-label="Ouvrir le menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -43,62 +45,256 @@
     </header>
 
     <main class="container py-5">
-      <h1>Bienvenue sur mon Portfolio</h1>
+      <section class="introduction">
+        <div class="introduction-texte">
+          <p class="sous-titre">Étudiant en Intelligence Artificielle</p>
 
-      <div class="presentation">
-        <img src="assets/image_index.avif" alt="Illustration de présentation" />
+          <h1>Hugo Fernandes Da Silva</h1>
+
+          <h2>Développement informatique &amp; FinTech</h2>
+
+          <p>
+            Passionné par la programmation, l'intelligence artificielle et la
+            finance, je développe mes compétences à travers mes études et mes
+            projets personnels.
+          </p>
+
+          <div class="introduction-boutons">
+            <a href="projects.html" class="btn-solid theme-primary">
+              Découvrir mes projets
+            </a>
+
+            <a href="contact.html" class="bouton-contact"> Me contacter </a>
+          </div>
+        </div>
+
+        <img
+          src="assets/illustration-dev.png"
+          alt="Illustration de programmation informatique"
+          class="introduction-image"
+        />
+      </section>
+
+      <section id="presentation" class="a-propos">
+        <p class="sous-titre">Découvrir mon profil</p>
+
+        <h2>À propos de moi</h2>
 
         <p>
-          Je m'appelle <strong>Hugo FERNANDES DA SILVA</strong>. Je suis
-          étudiant en Bachelor Intelligence Artificielle.
+          Actuellement étudiant en première année de Bachelor Intelligence
+          Artificielle, je souhaite évoluer dans le développement logiciel,
+          notamment dans le secteur des technologies financières.
         </p>
-      </div>
-      <section>
-        <h2>Sommaire</h2>
 
-        <ol>
-          <li><a href="#presentation">Présentation</a></li>
-          <li><a href="#parcours">Mon parcours</a></li>
-        </ol>
+        <div class="interets-grid">
+          <article class="interet">
+            <h3>Développement</h3>
+            <p>
+              Conception de sites web, de logiciels et d'applications
+              informatiques.
+            </p>
+          </article>
+
+          <article class="interet">
+            <h3>Intelligence artificielle</h3>
+            <p>
+              Apprentissage des technologies d'IA et exploration de leurs
+              applications.
+            </p>
+          </article>
+
+          <article class="interet">
+            <h3>Finance &amp; FinTech</h3>
+            <p>
+              Intérêt pour les marchés financiers et les solutions
+              technologiques.
+            </p>
+          </article>
+        </div>
       </section>
 
-      <section id="presentation">
-        <h2>Présentation</h2>
-
-        <ul>
-          <li>Nom : FERNANDES DA SILVA</li>
-          <li>Prénom : Hugo</li>
-          <li>Âge : 17 ans</li>
-          <li>Ville : Paris</li>
-          <li>Passions : Programmation, Jeux vidéo, Musique</li>
-          <li>Langues parlées : Français, Anglais, Espagnol</li>
-        </ul>
-      </section>
-
       <section>
+        <p class="sous-titre">Mes connaissances techniques</p>
         <h2>Mes compétences</h2>
+
+        <p>
+          Les technologies que j'apprends et utilise dans mes projets personnels
+          et scolaires.
+        </p>
+
+        <div class="competences-grid">
+          <article class="competence">
+            <h3>HTML</h3>
+            <p>Structure des pages web</p>
+          </article>
+
+          <article class="competence">
+            <h3>CSS</h3>
+            <p>Mise en page et Responsive Design</p>
+          </article>
+
+          <article class="competence">
+            <h3>JavaScript</h3>
+            <p>Interactivité et manipulation du DOM</p>
+          </article>
+
+          <article class="competence">
+            <h3>Python</h3>
+            <p>Programmation et algorithmique</p>
+          </article>
+
+          <article class="competence">
+            <h3>Bootstrap</h3>
+            <p>Composants et grilles responsive</p>
+          </article>
+
+          <article class="competence">
+            <h3>Git et GitHub</h3>
+            <p>Gestion de versions et publication</p>
+          </article>
+        </div>
 
         <button
           type="button"
           id="bouton-competences"
           class="btn-solid theme-primary"
         >
-          Afficher mes compétences
+          En savoir plus sur mes compétences
         </button>
 
         <ul id="liste-competences" class="masque">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>Bootstrap</li>
-          <li>JavaScript</li>
-          <li>Python</li>
-          <li>Git et GitHub</li>
+          <li>
+            <strong>HTML :</strong>
+            Structure sémantique, formulaires, tableaux et navigation.
+          </li>
+
+          <li>
+            <strong>CSS :</strong>
+            Flexbox, CSS Grid, Box Model et media queries.
+          </li>
+
+          <li>
+            <strong>JavaScript :</strong>
+            Variables, fonctions, conditions, événements et DOM.
+          </li>
+
+          <li>
+            <strong>Python :</strong>
+            Algorithmique et programmation.
+          </li>
+
+          <li>
+            <strong>Bootstrap :</strong>
+            Grilles responsive et composants graphiques.
+          </li>
+
+          <li>
+            <strong>Git et GitHub :</strong>
+            Gestion de versions, commits et GitHub Pages.
+          </li>
         </ul>
       </section>
 
-      <section id="parcours">
+      <section class="projets-accueil">
+        <p class="sous-titre">Mes réalisations</p>
+
+        <h2>Mes projets</h2>
+
+        <p>
+          Découvrez les projets personnels sur lesquels je travaille pour
+          développer mes connaissances et mettre en pratique mes compétences.
+        </p>
+
+        <div class="row">
+          <div class="col-12 sm:col-6 md:col-4 mb-4">
+            <article class="card h-100">
+              <img
+                src="assets/image_project1.png"
+                class="card-img-top"
+                alt="Financial Intelligence Hub"
+              />
+
+              <div class="card-body">
+                <h3 class="card-title">Financial Intelligence Hub</h3>
+
+                <p class="technologies">Python · IA · Finance</p>
+
+                <p class="card-text">
+                  Plateforme d'analyse financière et d'aide à la décision.
+                </p>
+
+                <a href="projects/project1.html" class="lien-projet">
+                  Découvrir le projet →
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 sm:col-6 md:col-4 mb-4">
+            <article class="card h-100">
+              <img
+                src="assets/image_project2.png"
+                class="card-img-top"
+                alt="Discord Community Bot"
+              />
+
+              <div class="card-body">
+                <h3 class="card-title">Discord Community Bot</h3>
+
+                <p class="technologies">JavaScript · Node.js</p>
+
+                <p class="card-text">
+                  Bot de gestion et d'automatisation de communautés Discord.
+                </p>
+
+                <a href="projects/project2.html" class="lien-projet">
+                  Découvrir le projet →
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 sm:col-6 md:col-4 mb-4">
+            <article class="card h-100">
+              <img
+                src="assets/image_project3.png"
+                class="card-img-top"
+                alt="Slime Tycoon"
+              />
+
+              <div class="card-body">
+                <h3 class="card-title">Slime Tycoon</h3>
+
+                <p class="technologies">Luau · Roblox Studio</p>
+
+                <p class="card-text">
+                  Développement collaboratif d'un jeu de type Tycoon.
+                </p>
+
+                <a href="projects/project3.html" class="lien-projet">
+                  Découvrir le projet →
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="tous-projets">
+          <a href="projects.html" class="btn-solid theme-primary">
+            Voir tous mes projets
+          </a>
+        </div>
+      </section>
+
+      <section id="parcours" class="parcours">
+        <p class="sous-titre">Ma formation</p>
         <h2>Mon parcours</h2>
-        <table>
+
+        <p>
+          Les principales étapes de mon parcours scolaire et de ma formation en
+          informatique.
+        </p>
+        <table class="tableau-parcours">
           <thead>
             <tr>
               <th>Année</th>
@@ -108,23 +304,47 @@
 
           <tbody>
             <tr>
-              <td>2023-2026</td>
-              <td>Années de Lycée</td>
+              <td>2026 - Aujourd'hui</td>
+              <td>
+                <h3>Bachelor Intelligence Artificielle</h3>
+                <p>
+                  Développement informatique, programmation et intelligence
+                  artificielle.
+                </p>
+              </td>
             </tr>
+
             <tr>
               <td>2026</td>
-              <td>Obtention du Baccalauréat</td>
+              <td>
+                <h3>Obtention du Baccalauréat</h3>
+                <p>Fin de mes études secondaires.</p>
+              </td>
             </tr>
+
             <tr>
-              <td>2026-2029</td>
-              <td>Bachelor en Intelligence Artificielle</td>
+              <td>2023 - 2026</td>
+              <td>
+                <h3>Études secondaires</h3>
+                <p>Années de formation au lycée.</p>
+              </td>
             </tr>
           </tbody>
         </table>
       </section>
-      <a href="projects.html" class="btn-solid theme-primary">
-        Voir mes projets
-      </a>
+
+      <section class="contact-accueil">
+        <h2>Restons en contact</h2>
+
+        <p>
+          Une question, une opportunité ou un projet ? N'hésitez pas à me
+          contacter.
+        </p>
+
+        <a href="contact.html" class="btn-solid theme-primary">
+          Me contacter
+        </a>
+      </section>
     </main>
 
     <footer>
