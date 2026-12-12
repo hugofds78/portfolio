@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Hugo FERNANDES DA SILVA - Contact</title>
+    <title>Hugo Fernandes Da Silva – Contact</title>
   </head>
   <body>
     <header>
@@ -21,12 +21,17 @@
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#menu"
+          aria-controls="menu"
           aria-label="Ouvrir le menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <dialog class="drawer drawer-end" id="menu">
+        <dialog
+          class="drawer drawer-end"
+          id="menu"
+          aria-label="Navigation principale"
+        >
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
               <li class="nav-item">
@@ -36,7 +41,12 @@
                 <a class="nav-link" href="projects.html">Projets</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link page-active" href="contact.html">Contact</a>
+                <a
+                  class="nav-link page-active"
+                  aria-current="page"
+                  href="contact.html"
+                  >Contact</a
+                >
               </li>
             </ul>
           </div>
@@ -45,57 +55,95 @@
     </header>
 
     <main class="container py-5">
-      <h1>Contact</h1>
+      <p class="sous-titre">Contact</p>
+
+      <h1>Me contacter</h1>
+
+      <p>
+        Pour une question sur mes projets ou une proposition de stage,
+        écrivez-moi par e-mail.
+      </p>
 
       <div class="contact-grid">
         <section class="coordonnees">
           <h2>Mes coordonnées</h2>
 
           <p>
-            Vous pouvez me contacter et retrouver mes projets grâce aux liens
-            suivants.
+            Pour découvrir mon travail, vous pouvez aussi consulter mon profil
+            GitHub.
           </p>
 
-          <ul>
-            <li><strong>Localisation :</strong> Paris, France</li>
+          <div class="information-contact">
+            <h3>Localisation</h3>
+            <p>Paris, France</p>
+          </div>
 
-            <li>
-              <strong>Email :</strong>
-              <a href="mailto:hugofds78@gmail.com"> hugofds78@gmail.com </a>
-            </li>
+          <div class="information-contact">
+            <h3>E-mail</h3>
+            <p>
+              <a href="mailto:hugofds78@gmail.com">Écrire par e-mail</a>
+            </p>
+          </div>
 
-            <li>
-              <strong>GitHub :</strong>
+          <div class="information-contact">
+            <h3>GitHub</h3>
+            <p>
               <a
                 href="https://github.com/hugofds78"
                 target="_blank"
                 rel="noopener"
               >
-                Mon profil GitHub
+                Voir mon profil GitHub
               </a>
-            </li>
-          </ul>
+            </p>
+          </div>
+
+          <div class="information-contact">
+            <h3>Formation</h3>
+            <p>Bachelor Intelligence Artificielle</p>
+          </div>
         </section>
 
         <section class="formulaire-contact">
-          <h2>Formulaire de contact</h2>
+          <h2>Formulaire de test</h2>
 
-          <p>Vous pouvez tester le formulaire ci-dessous.</p>
+          <p>
+            Tous les champs sont obligatoires pour tester la validation. Vous
+            pouvez utiliser des données fictives.
+          </p>
 
           <form class="d-flex flex-column gap-3">
             <div class="form-field">
               <label for="nom" class="form-label">Nom :</label>
-              <input type="text" class="form-control" id="nom" required />
+              <input
+                type="text"
+                class="form-control"
+                id="nom"
+                placeholder="Votre nom"
+                required
+              />
             </div>
 
             <div class="form-field">
               <label for="prenom" class="form-label">Prénom :</label>
-              <input type="text" class="form-control" id="prenom" required />
+              <input
+                type="text"
+                class="form-control"
+                id="prenom"
+                placeholder="Votre prénom"
+                required
+              />
             </div>
 
             <div class="form-field">
-              <label for="email" class="form-label">Email :</label>
-              <input type="email" class="form-control" id="email" required />
+              <label for="email" class="form-label">E-mail :</label>
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                placeholder="Votre adresse e-mail"
+                required
+              />
             </div>
 
             <div class="form-field">
@@ -103,36 +151,71 @@
               <textarea
                 class="form-control"
                 id="message"
-                rows="4"
+                rows="5"
+                placeholder="Votre message"
                 required
               ></textarea>
             </div>
 
-            <p>
-              Ce formulaire est une démonstration et ne transmet pas de message.
+            <p class="information-formulaire">
+              Aucun message ne sera envoyé. Pour m’écrire, utilisez mon adresse
+              e-mail.
             </p>
 
             <button
               type="submit"
               class="btn-solid theme-primary align-self-end"
             >
-              Envoyer
+              Vérifier
             </button>
           </form>
         </section>
       </div>
 
       <a href="index.html" class="btn-solid theme-primary">
-        Retour à l'accueil
+        Retour à l’accueil
       </a>
     </main>
 
     <footer>
-      <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
+      <div class="footer-contenu">
+        <div class="footer-presentation">
+          <h3>Hugo Fernandes Da Silva</h3>
+          <p>Étudiant en Bachelor Intelligence Artificielle.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projects.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-liens">
+          <h3>Mes liens</h3>
+          <ul>
+            <li>
+              <a
+                href="https://github.com/hugofds78"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:hugofds78@gmail.com">E-mail</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Hugo Fernandes Da Silva. Tous droits réservés.
+      </p>
     </footer>
     <script
       type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"
     ></script>
   </body>
 </html>

@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
     />
     <link rel="stylesheet" href="../css/style.css" />
-    <title>Discord Community Bot - Portfolio</title>
+    <title>Slime Ranch Bot – Portfolio</title>
   </head>
 
   <body>
@@ -23,19 +23,27 @@
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#menu"
+          aria-controls="menu"
           aria-label="Ouvrir le menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <dialog class="drawer drawer-end" id="menu">
+        <dialog
+          class="drawer drawer-end"
+          id="menu"
+          aria-label="Navigation principale"
+        >
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
               <li class="nav-item">
                 <a class="nav-link" href="../index.html">Accueil</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link page-active" href="../projects.html"
+                <a
+                  class="nav-link page-active"
+                  aria-current="location"
+                  href="../projects.html"
                   >Projets</a
                 >
               </li>
@@ -49,54 +57,75 @@
     </header>
 
     <main class="container py-5">
-      <h1>Discord Community Bot</h1>
+      <section class="introduction-projet">
+        <div class="introduction-projet-texte">
+          <p class="sous-titre">Projet personnel</p>
 
-      <img
-        src="../assets/image_project2.png"
-        alt="Présentation du Slime Ranch Bot"
-        class="image-projet"
-      />
+          <h1>Slime Ranch Bot</h1>
 
-      <section>
-        <h2>Présentation du projet</h2>
+          <p class="technologies">JavaScript · Node.js · discord.js</p>
 
-        <p>
-          Développement d'un bot Discord nommé Slime Ranch Bot, destiné à la
-          communauté de notre jeu Roblox Slime Tycoon.
-        </p>
+          <p class="statut-projet">En développement</p>
+
+          <h2>Présentation du projet</h2>
+
+          <p>
+            Je développe Slime Ranch Bot pour l’équipe qui anime le serveur
+            Discord de Slime Ranch Tycoon. L’objectif est de simplifier la
+            gestion des membres et de tenir les joueurs au courant des
+            nouveautés du jeu.
+          </p>
+        </div>
+
+        <img
+          src="../assets/image_project2.png"
+          alt="Illustration conceptuelle des commandes Discord de Slime Ranch Bot"
+          class="image-projet"
+        />
       </section>
 
-      <section>
-        <h2>Objectifs du projet</h2>
+      <div class="details-grid">
+        <section class="a-propos">
+          <h2>Objectifs du projet</h2>
 
-        <ul>
-          <li>Automatiser la gestion du serveur Discord</li>
-          <li>Faciliter la modération du serveur</li>
-          <li>Gérer les rôles des membres</li>
-          <li>Organiser des événements communautaires</li>
-          <li>Publier les annonces du jeu</li>
-        </ul>
-      </section>
+          <ul>
+            <li>Automatiser les tâches répétitives sur Discord</li>
+            <li>Faciliter la modération du serveur</li>
+            <li>Gérer les rôles des membres</li>
+            <li>Organiser des événements communautaires</li>
+            <li>Publier les annonces du jeu</li>
+          </ul>
+        </section>
 
-      <section>
-        <h2>Technologies utilisées</h2>
+        <section class="a-propos">
+          <h2>Technologies utilisées</h2>
 
-        <ul>
-          <li>JavaScript</li>
-          <li>Node.js</li>
-          <li>Discord.js</li>
-          <li>Git et GitHub</li>
-        </ul>
-      </section>
+          <ul>
+            <li>JavaScript</li>
+            <li>Node.js</li>
+            <li>discord.js</li>
+            <li>Git et GitHub</li>
+          </ul>
+        </section>
 
-      <section>
-        <h2>État du projet</h2>
+        <section class="a-propos">
+          <h2>Mon rôle dans le projet</h2>
 
-        <p>
-          Le bot est actuellement en développement. Certaines commandes sont en
-          cours de test.
-        </p>
-      </section>
+          <p>
+            Je suis le développeur principal du bot. Je conçois et je teste les
+            commandes de modération et de gestion des rôles.
+          </p>
+        </section>
+
+        <section class="a-propos">
+          <h2>État du projet</h2>
+
+          <p>
+            Le développement se poursuit. Certaines commandes sont encore en
+            phase de test.
+          </p>
+        </section>
+      </div>
 
       <a href="../projects.html" class="btn-solid theme-primary">
         Retour aux projets
@@ -104,12 +133,45 @@
     </main>
 
     <footer>
-      <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
+      <div class="footer-contenu">
+        <div class="footer-presentation">
+          <h3>Hugo Fernandes Da Silva</h3>
+          <p>Étudiant en Bachelor Intelligence Artificielle.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../projects.html">Projets</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-liens">
+          <h3>Mes liens</h3>
+          <ul>
+            <li>
+              <a
+                href="https://github.com/hugofds78"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:hugofds78@gmail.com">E-mail</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Hugo Fernandes Da Silva. Tous droits réservés.
+      </p>
     </footer>
 
     <script
       type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"
     ></script>
   </body>
 </html>

@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
     />
     <link rel="stylesheet" href="../css/style.css" />
-    <title>Financial Intelligence Hub - Portfolio</title>
+    <title>Financial Intelligence Hub – Portfolio</title>
   </head>
 
   <body>
@@ -23,19 +23,27 @@
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#menu"
+          aria-controls="menu"
           aria-label="Ouvrir le menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <dialog class="drawer drawer-end" id="menu">
+        <dialog
+          class="drawer drawer-end"
+          id="menu"
+          aria-label="Navigation principale"
+        >
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
               <li class="nav-item">
                 <a class="nav-link" href="../index.html">Accueil</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link page-active" href="../projects.html"
+                <a
+                  class="nav-link page-active"
+                  aria-current="location"
+                  href="../projects.html"
                   >Projets</a
                 >
               </li>
@@ -49,45 +57,72 @@
     </header>
 
     <main class="container py-5">
-      <h1>Financial Intelligence Hub</h1>
+      <section class="introduction-projet">
+        <div class="introduction-projet-texte">
+          <p class="sous-titre">Projet personnel</p>
 
-      <img
-        src="../assets/image_project1.png"
-        alt="Interface du Financial Intelligence Hub"
-        class="image-projet"
-      />
+          <h1>Financial Intelligence Hub</h1>
 
-      <section>
-        <h2>Présentation du projet</h2>
+          <p class="technologies">Python · Analyse financière</p>
 
-        <p>Projet personnel de plateforme d'analyse financière.</p>
+          <p class="statut-projet">En développement</p>
+
+          <h2>Présentation du projet</h2>
+
+          <p>
+            Je développe Financial Intelligence Hub pour réunir l’analyse des
+            marchés et le suivi des risques dans une même application. Mon
+            objectif est de faciliter la comparaison des opportunités
+            d’investissement.
+          </p>
+        </div>
+
+        <img
+          src="../assets/image_project1.png"
+          alt="Illustration conceptuelle d’un tableau de bord présentant des données financières"
+          class="image-projet"
+        />
       </section>
 
-      <section>
-        <h2>Objectifs du projet</h2>
+      <div class="details-grid">
+        <section class="a-propos">
+          <h2>Objectifs du projet</h2>
 
-        <ul>
-          <li>Analyser les marchés financiers</li>
-          <li>Rechercher des opportunités</li>
-          <li>Suivre les risques financiers</li>
-          <li>Utiliser l'intelligence artificielle</li>
-        </ul>
-      </section>
+          <ul>
+            <li>Analyser les marchés financiers</li>
+            <li>Repérer des opportunités d’investissement</li>
+            <li>Suivre les risques financiers</li>
+            <li>Explorer l’apport de l’IA à l’analyse des données</li>
+          </ul>
+        </section>
 
-      <section>
-        <h2>Technologies utilisées</h2>
+        <section class="a-propos">
+          <h2>Technologies</h2>
 
-        <ul>
-          <li>Python</li>
-          <li>Intelligence artificielle</li>
-        </ul>
-      </section>
+          <ul>
+            <li>Python</li>
+            <li>Intelligence artificielle (à l’étude)</li>
+          </ul>
+        </section>
 
-      <section>
-        <h2>État du projet</h2>
+        <section class="a-propos">
+          <h2>Mon rôle dans le projet</h2>
 
-        <p>Projet actuellement en développement.</p>
-      </section>
+          <p>
+            J’ai lancé ce projet personnel. Je définis les besoins, je conçois
+            l’architecture et je travaille sur les outils d’analyse en Python.
+          </p>
+        </section>
+
+        <section class="a-propos">
+          <h2>État du projet</h2>
+
+          <p>
+            La plateforme est en développement. L’intégration de modèles d’IA
+            fait partie des objectifs du projet.
+          </p>
+        </section>
+      </div>
 
       <a href="../projects.html" class="btn-solid theme-primary">
         Retour aux projets
@@ -95,12 +130,45 @@
     </main>
 
     <footer>
-      <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
+      <div class="footer-contenu">
+        <div class="footer-presentation">
+          <h3>Hugo Fernandes Da Silva</h3>
+          <p>Étudiant en Bachelor Intelligence Artificielle.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../projects.html">Projets</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-liens">
+          <h3>Mes liens</h3>
+          <ul>
+            <li>
+              <a
+                href="https://github.com/hugofds78"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:hugofds78@gmail.com">E-mail</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Hugo Fernandes Da Silva. Tous droits réservés.
+      </p>
     </footer>
 
     <script
       type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"
     ></script>
   </body>
 </html>

@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Hugo FERNANDES DA SILVA - Accueil</title>
+    <title>Hugo Fernandes Da Silva – Accueil</title>
   </head>
   <body>
     <header>
@@ -21,16 +21,26 @@
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#menu"
+          aria-controls="menu"
           aria-label="Ouvrir le menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <dialog class="drawer drawer-end" id="menu">
+        <dialog
+          class="drawer drawer-end"
+          id="menu"
+          aria-label="Navigation principale"
+        >
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
               <li class="nav-item">
-                <a class="nav-link page-active" href="index.html">Accueil</a>
+                <a
+                  class="nav-link page-active"
+                  aria-current="page"
+                  href="index.html"
+                  >Accueil</a
+                >
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="projects.html">Projets</a>
@@ -44,24 +54,25 @@
       </nav>
     </header>
 
-    <main class="container py-5">
+    <main class="container py-5 accueil">
       <section class="introduction">
         <div class="introduction-texte">
-          <p class="sous-titre">Étudiant en Intelligence Artificielle</p>
+          <p class="sous-titre">
+            Étudiant en première année de Bachelor Intelligence Artificielle
+          </p>
 
           <h1>Hugo Fernandes Da Silva</h1>
 
-          <h2>Développement informatique &amp; FinTech</h2>
+          <h2>Développement web et logiciel</h2>
 
           <p>
-            Passionné par la programmation, l'intelligence artificielle et la
-            finance, je développe mes compétences à travers mes études et mes
-            projets personnels.
+            Je développe un outil d’analyse financière et un bot Discord. Je
+            participe aussi à la création d’un jeu sur Roblox avec mon équipe.
           </p>
 
           <div class="introduction-boutons">
             <a href="projects.html" class="btn-solid theme-primary">
-              Découvrir mes projets
+              Mes projets
             </a>
 
             <a href="contact.html" class="bouton-contact"> Me contacter </a>
@@ -70,85 +81,114 @@
 
         <img
           src="assets/illustration-dev.png"
-          alt="Illustration de programmation informatique"
+          alt="Illustration d’une personne qui programme sur un ordinateur"
           class="introduction-image"
         />
       </section>
 
       <section id="presentation" class="a-propos">
-        <p class="sous-titre">Découvrir mon profil</p>
+        <p class="sous-titre">Mon objectif</p>
 
         <h2>À propos de moi</h2>
 
         <p>
-          Actuellement étudiant en première année de Bachelor Intelligence
-          Artificielle, je souhaite évoluer dans le développement logiciel,
-          notamment dans le secteur des technologies financières.
+          J’aimerais devenir développeur dans les technologies financières
+          (FinTech). Ce qui m’intéresse, c’est de rendre les données de marché
+          plus faciles à comprendre.
         </p>
 
         <div class="interets-grid">
           <article class="interet">
-            <h3>Développement</h3>
+            <h3>Sites web</h3>
             <p>
-              Conception de sites web, de logiciels et d'applications
-              informatiques.
+              Créer des sites et des applications, de la structure des pages aux
+              interactions.
             </p>
           </article>
 
           <article class="interet">
-            <h3>Intelligence artificielle</h3>
-            <p>
-              Apprentissage des technologies d'IA et exploration de leurs
-              applications.
-            </p>
+            <h3>Intelligence Artificielle</h3>
+            <p>Comprendre comment l’IA peut aider à analyser des données.</p>
           </article>
 
           <article class="interet">
-            <h3>Finance &amp; FinTech</h3>
+            <h3>Finance</h3>
             <p>
-              Intérêt pour les marchés financiers et les solutions
-              technologiques.
+              Étudier les marchés financiers et les risques liés aux
+              investissements.
             </p>
           </article>
         </div>
       </section>
 
       <section>
-        <p class="sous-titre">Mes connaissances techniques</p>
+        <p class="sous-titre">Langages et outils</p>
         <h2>Mes compétences</h2>
 
-        <p>
-          Les technologies que j'apprends et utilise dans mes projets personnels
-          et scolaires.
-        </p>
+        <p>Je mets en pratique ces notions en cours et dans mes projets.</p>
 
         <div class="competences-grid">
           <article class="competence">
+            <img
+              src="assets/logos/html.svg"
+              alt="Logo HTML"
+              class="logo-competence"
+            />
             <h3>HTML</h3>
             <p>Structure des pages web</p>
           </article>
 
           <article class="competence">
+            <img
+              src="assets/logos/css.svg"
+              alt="Logo CSS"
+              class="logo-competence"
+            />
             <h3>CSS</h3>
-            <p>Mise en page et Responsive Design</p>
+            <p>Adaptation aux tailles d’écran</p>
           </article>
 
           <article class="competence">
+            <img
+              src="assets/logos/javascript.svg"
+              alt="Logo JavaScript"
+              class="logo-competence"
+            />
             <h3>JavaScript</h3>
             <p>Interactivité et manipulation du DOM</p>
           </article>
 
           <article class="competence">
+            <img
+              src="assets/logos/python.svg"
+              alt="Logo Python"
+              class="logo-competence"
+            />
             <h3>Python</h3>
             <p>Programmation et algorithmique</p>
           </article>
 
           <article class="competence">
+            <img
+              src="assets/logos/bootstrap.svg"
+              alt="Logo Bootstrap"
+              class="logo-competence"
+            />
             <h3>Bootstrap</h3>
-            <p>Composants et grilles responsive</p>
+            <p>Grilles et composants d’interface</p>
           </article>
 
           <article class="competence">
+            <img
+              src="assets/logos/git.svg"
+              alt="Logo Git"
+              class="logo-competence"
+            />
+            <img
+              src="assets/logos/github.svg"
+              alt="Logo GitHub"
+              class="logo-competence"
+            />
             <h3>Git et GitHub</h3>
             <p>Gestion de versions et publication</p>
           </article>
@@ -157,9 +197,10 @@
         <button
           type="button"
           id="bouton-competences"
+          aria-controls="liste-competences"
           class="btn-solid theme-primary"
         >
-          En savoir plus sur mes compétences
+          Voir les détails
         </button>
 
         <ul id="liste-competences" class="masque">
@@ -170,7 +211,7 @@
 
           <li>
             <strong>CSS :</strong>
-            Flexbox, CSS Grid, Box Model et media queries.
+            Flexbox, CSS Grid, modèle de boîte et requêtes média.
           </li>
 
           <li>
@@ -185,7 +226,7 @@
 
           <li>
             <strong>Bootstrap :</strong>
-            Grilles responsive et composants graphiques.
+            Grilles adaptatives et composants d’interface.
           </li>
 
           <li>
@@ -196,13 +237,13 @@
       </section>
 
       <section class="projets-accueil">
-        <p class="sous-titre">Mes réalisations</p>
+        <p class="sous-titre">En développement</p>
 
         <h2>Mes projets</h2>
 
         <p>
-          Découvrez les projets personnels sur lesquels je travaille pour
-          développer mes connaissances et mettre en pratique mes compétences.
+          Je mène deux projets personnels et je participe à un projet collectif
+          chez Goo Ranch Studios.
         </p>
 
         <div class="row">
@@ -211,20 +252,25 @@
               <img
                 src="assets/image_project1.png"
                 class="card-img-top"
-                alt="Financial Intelligence Hub"
+                alt="Illustration conceptuelle du tableau de bord Financial Intelligence Hub"
               />
 
               <div class="card-body">
                 <h3 class="card-title">Financial Intelligence Hub</h3>
 
-                <p class="technologies">Python · IA · Finance</p>
+                <p class="technologies">Python · Analyse financière</p>
 
                 <p class="card-text">
-                  Plateforme d'analyse financière et d'aide à la décision.
+                  Une plateforme pour analyser les marchés financiers et suivre
+                  les risques liés aux investissements.
                 </p>
 
-                <a href="projects/project1.html" class="lien-projet">
-                  Découvrir le projet →
+                <a
+                  href="projects/project1.html"
+                  aria-label="Découvrir le projet Financial Intelligence Hub"
+                  class="btn-solid theme-primary"
+                >
+                  Découvrir
                 </a>
               </div>
             </article>
@@ -235,20 +281,25 @@
               <img
                 src="assets/image_project2.png"
                 class="card-img-top"
-                alt="Discord Community Bot"
+                alt="Illustration conceptuelle du bot Discord Slime Ranch Bot"
               />
 
               <div class="card-body">
-                <h3 class="card-title">Discord Community Bot</h3>
+                <h3 class="card-title">Slime Ranch Bot</h3>
 
-                <p class="technologies">JavaScript · Node.js</p>
+                <p class="technologies">JavaScript · Node.js · discord.js</p>
 
                 <p class="card-text">
-                  Bot de gestion et d'automatisation de communautés Discord.
+                  Un bot Discord pour gérer les rôles et diffuser les annonces
+                  du jeu Slime Ranch Tycoon.
                 </p>
 
-                <a href="projects/project2.html" class="lien-projet">
-                  Découvrir le projet →
+                <a
+                  href="projects/project2.html"
+                  aria-label="Découvrir le projet Slime Ranch Bot"
+                  class="btn-solid theme-primary"
+                >
+                  Découvrir
                 </a>
               </div>
             </article>
@@ -259,20 +310,25 @@
               <img
                 src="assets/image_project3.png"
                 class="card-img-top"
-                alt="Slime Tycoon"
+                alt="Illustration conceptuelle du jeu Roblox Slime Ranch Tycoon"
               />
 
               <div class="card-body">
-                <h3 class="card-title">Slime Tycoon</h3>
+                <h3 class="card-title">Slime Ranch Tycoon</h3>
 
                 <p class="technologies">Luau · Roblox Studio</p>
 
                 <p class="card-text">
-                  Développement collaboratif d'un jeu de type Tycoon.
+                  Un jeu de gestion sur Roblox autour des slimes, développé en
+                  équipe chez Goo Ranch Studios.
                 </p>
 
-                <a href="projects/project3.html" class="lien-projet">
-                  Découvrir le projet →
+                <a
+                  href="projects/project3.html"
+                  aria-label="Découvrir le projet Slime Ranch Tycoon"
+                  class="btn-solid theme-primary"
+                >
+                  Découvrir
                 </a>
               </div>
             </article>
@@ -281,7 +337,7 @@
 
         <div class="tous-projets">
           <a href="projects.html" class="btn-solid theme-primary">
-            Voir tous mes projets
+            Tous mes projets
           </a>
         </div>
       </section>
@@ -291,8 +347,7 @@
         <h2>Mon parcours</h2>
 
         <p>
-          Les principales étapes de mon parcours scolaire et de ma formation en
-          informatique.
+          Après le lycée, j’ai choisi de poursuivre mes études en informatique.
         </p>
         <table class="tableau-parcours">
           <thead>
@@ -304,29 +359,29 @@
 
           <tbody>
             <tr>
-              <td>2026 - Aujourd'hui</td>
+              <td class="date-parcours">Depuis 2026</td>
               <td>
                 <h3>Bachelor Intelligence Artificielle</h3>
                 <p>
-                  Développement informatique, programmation et intelligence
-                  artificielle.
+                  Première année consacrée à la programmation et aux bases de
+                  l’intelligence artificielle.
                 </p>
               </td>
             </tr>
 
             <tr>
-              <td>2026</td>
+              <td class="date-parcours">2026</td>
               <td>
-                <h3>Obtention du Baccalauréat</h3>
+                <h3>Baccalauréat</h3>
                 <p>Fin de mes études secondaires.</p>
               </td>
             </tr>
 
             <tr>
-              <td>2023 - 2026</td>
+              <td class="date-parcours">2023 – 2026</td>
               <td>
-                <h3>Études secondaires</h3>
-                <p>Années de formation au lycée.</p>
+                <h3>Lycée</h3>
+                <p>Préparation du baccalauréat.</p>
               </td>
             </tr>
           </tbody>
@@ -336,10 +391,7 @@
       <section class="contact-accueil">
         <h2>Restons en contact</h2>
 
-        <p>
-          Une question, une opportunité ou un projet ? N'hésitez pas à me
-          contacter.
-        </p>
+        <p>Vous souhaitez discuter d’un projet ou me proposer un stage ?</p>
 
         <a href="contact.html" class="btn-solid theme-primary">
           Me contacter
@@ -348,11 +400,44 @@
     </main>
 
     <footer>
-      <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
+      <div class="footer-contenu">
+        <div class="footer-presentation">
+          <h3>Hugo Fernandes Da Silva</h3>
+          <p>Étudiant en Bachelor Intelligence Artificielle.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projects.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-liens">
+          <h3>Mes liens</h3>
+          <ul>
+            <li>
+              <a
+                href="https://github.com/hugofds78"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:hugofds78@gmail.com">E-mail</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Hugo Fernandes Da Silva. Tous droits réservés.
+      </p>
     </footer>
     <script
       type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"
     ></script>
     <script src="script.js"></script>
   </body>

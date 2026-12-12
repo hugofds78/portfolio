@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Hugo FERNANDES DA SILVA - Projets</title>
+    <title>Hugo Fernandes Da Silva – Projets</title>
   </head>
   <body>
     <header>
@@ -21,19 +21,29 @@
           type="button"
           data-bs-toggle="drawer"
           data-bs-target="#menu"
+          aria-controls="menu"
           aria-label="Ouvrir le menu"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <dialog class="drawer drawer-end" id="menu">
+        <dialog
+          class="drawer drawer-end"
+          id="menu"
+          aria-label="Navigation principale"
+        >
           <div class="drawer-body">
             <ul class="nav navbar-nav ms-auto">
               <li class="nav-item">
                 <a class="nav-link" href="index.html">Accueil</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link page-active" href="projects.html">Projets</a>
+                <a
+                  class="nav-link page-active"
+                  aria-current="page"
+                  href="projects.html"
+                  >Projets</a
+                >
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="contact.html">Contact</a>
@@ -45,7 +55,8 @@
     </header>
 
     <main class="container py-5">
-      <h1>Mes Projets</h1>
+      <p class="sous-titre">Projets personnels et collaboratifs</p>
+      <h1>Mes projets</h1>
 
       <section class="row">
         <div class="col-12 sm:col-6 md:col-4 mb-4">
@@ -53,20 +64,26 @@
             <img
               src="assets/image_project1.png"
               class="card-img-top"
-              alt="Financial Intelligence Hub"
+              alt="Illustration conceptuelle du tableau de bord Financial Intelligence Hub"
             />
 
             <div class="card-body">
-              <h3 class="card-title">Financial Intelligence Hub</h3>
+              <p class="statut-projet">En développement</p>
+              <h2 class="card-title">Financial Intelligence Hub</h2>
 
-              <p class="technologies">Python · IA · Finance</p>
+              <p class="technologies">Python · Analyse financière</p>
 
               <p class="card-text">
-                Plateforme d'analyse financière et d'aide à la décision.
+                Une plateforme pour analyser les marchés financiers et suivre
+                les risques liés aux investissements.
               </p>
 
-              <a href="projects/project1.html" class="lien-projet">
-                Découvrir le projet →
+              <a
+                href="projects/project1.html"
+                aria-label="Découvrir le projet Financial Intelligence Hub"
+                class="btn-solid theme-primary"
+              >
+                Découvrir
               </a>
             </div>
           </article>
@@ -77,20 +94,26 @@
             <img
               src="assets/image_project2.png"
               class="card-img-top"
-              alt="Discord Community Bot"
+              alt="Illustration conceptuelle du bot Discord Slime Ranch Bot"
             />
 
             <div class="card-body">
-              <h3 class="card-title">Discord Community Bot</h3>
+              <p class="statut-projet">En développement</p>
+              <h2 class="card-title">Slime Ranch Bot</h2>
 
-              <p class="technologies">JavaScript · Node.js</p>
+              <p class="technologies">JavaScript · Node.js · discord.js</p>
 
               <p class="card-text">
-                Bot de gestion et d'automatisation de communautés Discord.
+                Un bot Discord pour gérer les rôles et diffuser les annonces du
+                jeu Slime Ranch Tycoon.
               </p>
 
-              <a href="projects/project2.html" class="lien-projet">
-                Découvrir le projet →
+              <a
+                href="projects/project2.html"
+                aria-label="Découvrir le projet Slime Ranch Bot"
+                class="btn-solid theme-primary"
+              >
+                Découvrir
               </a>
             </div>
           </article>
@@ -101,33 +124,80 @@
             <img
               src="assets/image_project3.png"
               class="card-img-top"
-              alt="Slime Tycoon"
+              alt="Illustration conceptuelle du jeu Roblox Slime Ranch Tycoon"
             />
 
             <div class="card-body">
-              <h3 class="card-title">Slime Tycoon</h3>
+              <p class="statut-projet">En développement</p>
+              <h2 class="card-title">Slime Ranch Tycoon</h2>
 
               <p class="technologies">Luau · Roblox Studio</p>
 
               <p class="card-text">
-                Développement collaboratif d'un jeu de type Tycoon.
+                Un jeu de gestion sur Roblox autour des slimes, développé en
+                équipe chez Goo Ranch Studios.
               </p>
 
-              <a href="projects/project3.html" class="lien-projet">
-                Découvrir le projet →
+              <a
+                href="projects/project3.html"
+                aria-label="Découvrir le projet Slime Ranch Tycoon"
+                class="btn-solid theme-primary"
+              >
+                Découvrir
               </a>
             </div>
           </article>
         </div>
       </section>
+      <section class="a-propos">
+        <h2>Ce que j’apprends</h2>
+        <p>
+          Avec le Hub, j’explore l’analyse financière en Python. Pour le bot, je
+          traduis les besoins de notre communauté Discord en commandes. Avec le
+          jeu, j’apprends à coordonner le travail d’une équipe.
+        </p>
+      </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 Hugo FERNANDES DA SILVA. Tous droits réservés.</p>
+      <div class="footer-contenu">
+        <div class="footer-presentation">
+          <h3>Hugo Fernandes Da Silva</h3>
+          <p>Étudiant en Bachelor Intelligence Artificielle.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="projects.html">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-liens">
+          <h3>Mes liens</h3>
+          <ul>
+            <li>
+              <a
+                href="https://github.com/hugofds78"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="mailto:hugofds78@gmail.com">E-mail</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Hugo Fernandes Da Silva. Tous droits réservés.
+      </p>
     </footer>
     <script
       type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"
     ></script>
   </body>
 </html>
