@@ -14,6 +14,7 @@ img {
   --couleur-texte: #475569;
   --couleur-fond: #f8fafc;
   --couleur-accent: #2563eb;
+  --bs-primary-focus-ring: #2563eb;
 }
 
 body {
@@ -40,10 +41,6 @@ th {
   color: white;
 }
 
-tr:nth-child(even) {
-  background-color: var(--couleur-fond);
-}
-
 .navbar {
   background-color: white;
   padding: 20px 30px;
@@ -58,6 +55,13 @@ tr:nth-child(even) {
 
 .logo-point {
   color: var(--couleur-accent);
+}
+
+.logo-competence {
+  width: 40px;
+  height: auto;
+  margin-right: 15px;
+  margin-bottom: 15px;
 }
 
 .nav-link {
@@ -98,8 +102,7 @@ h2 {
 
 .card-img-top {
   width: 100%;
-  height: 200px;
-  object-fit: cover;
+  height: auto;
 }
 
 .card-body {
@@ -133,9 +136,55 @@ h2 {
 .coordonnees,
 .formulaire-contact {
   background-color: white;
-  border: 1px solid var(--couleur-secondaire);
-  border-radius: 10px;
-  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.information-contact {
+  padding: 15px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.information-contact h3 {
+  color: var(--couleur-principale);
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.information-contact p {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+.information-contact a {
+  color: var(--couleur-accent);
+  text-decoration: none;
+}
+
+.information-contact a:hover {
+  text-decoration: underline;
+}
+
+.formulaire-contact label {
+  color: var(--couleur-principale);
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.formulaire-contact .form-control {
+  border: 1px solid var(--couleur-texte);
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.information-formulaire {
+  background-color: var(--couleur-fond);
+  border-left: 3px solid var(--couleur-accent);
+  padding: 12px;
+  font-size: 14px;
+  margin-bottom: 0;
 }
 
 footer {
@@ -151,6 +200,12 @@ footer p {
   margin: 0;
 }
 
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
 .btn-solid.theme-primary {
   background-color: var(--couleur-secondaire);
   border-color: var(--couleur-secondaire);
@@ -159,6 +214,7 @@ footer p {
   padding: 12px 20px;
   font-size: 15px;
   text-decoration: none;
+  max-width: 100%;
 }
 
 .btn-solid.theme-primary:hover {
@@ -370,7 +426,7 @@ main a:hover {
   text-align: left;
 }
 
-.tableau-parcours td:first-child {
+.tableau-parcours .date-parcours {
   width: 25%;
   color: var(--couleur-accent);
   font-weight: bold;
@@ -410,6 +466,96 @@ main a:hover {
   border-color: var(--couleur-secondaire);
 }
 
+.competence:hover {
+  border: 1px solid var(--couleur-accent);
+}
+
+.interet:hover {
+  border: 1px solid var(--couleur-accent);
+}
+
+.card:hover {
+  border: 1px solid var(--couleur-accent);
+}
+
+.footer-contenu {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  text-align: left;
+  padding: 20px;
+}
+
+footer h3 {
+  color: white;
+  font-size: 20px;
+}
+
+footer a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: white;
+}
+
+.copyright {
+  border-top: 1px solid #334155;
+  padding-top: 20px;
+}
+
+.statut-projet {
+  color: var(--couleur-accent);
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+.details-grid {
+  margin-bottom: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.details-grid .a-propos {
+  margin-bottom: 0;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+}
+
+.introduction-projet {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.introduction-projet-texte {
+  flex: 1;
+}
+
+.introduction-projet h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.introduction-projet h2 {
+  font-size: 22px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.introduction-projet .image-projet {
+  width: 45%;
+  height: auto;
+  margin-bottom: 0;
+}
+
 @media (max-width: 768px) {
   body {
     font-size: 16px;
@@ -426,6 +572,38 @@ main a:hover {
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 15px;
+  }
+
+  .coordonnees,
+  .formulaire-contact {
+    padding: 20px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .details-grid .a-propos {
+    padding: 20px;
+  }
+
+  .introduction-projet {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .introduction-projet h1 {
+    font-size: 28px;
+  }
+
+  .introduction-projet h2 {
+    font-size: 20px;
+  }
+
+  .introduction-projet .image-projet {
+    width: 100%;
   }
 
   th,
@@ -499,6 +677,17 @@ main a:hover {
     font-size: 22px;
   }
 
+  .navbar .drawer {
+    width: 75%;
+    max-width: 300px;
+  }
+
+  .navbar .navbar-nav {
+    width: 100%;
+    text-align: left;
+    gap: 15px;
+  }
+
   main section {
     margin-bottom: 30px;
   }
@@ -506,10 +695,80 @@ main a:hover {
   .contact-accueil {
     padding: 25px 15px;
   }
+
+  .footer-contenu {
+    flex-direction: column;
+    text-align: center;
+  }
 }
 
 @media (max-width: 480px) {
   .competences-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 360px) {
+  .details-grid .a-propos {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .coordonnees,
+  .formulaire-contact {
+    padding: 9px;
+  }
+}
+
+@media (max-width: 420px) {
+  .parcours {
+    padding: 4px;
+  }
+
+  .tableau-parcours td,
+  .tableau-parcours th {
+    padding: 8px 2px;
+  }
+}
+
+@media (max-width: 360px) {
+  .accueil {
+    padding: 5px;
+  }
+}
+
+@media (min-width: 769px) {
+  .introduction {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 1023px) {
+  .interets-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .competences-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .competences-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  #presentation,
+  .interet {
+    padding: 10px;
   }
 }
