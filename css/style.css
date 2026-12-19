@@ -1,27 +1,27 @@
 /* Variables CSS */
 :root {
-  --couleur-principale: #0f172a;
-  --couleur-secondaire: #1e3a5f;
-  --couleur-texte: #475569;
-  --couleur-fond: #f8fafc;
-  --couleur-accent: #2563eb;
-  --couleur-bordure: #e2e8f0;
-  --couleur-texte-footer: #cbd5e1;
-  --bs-primary-focus-ring: #2563eb;
+  --couleur-principale: #16233a;
+  --couleur-secondaire: #2b4a78;
+  --couleur-texte: #46546b;
+  --couleur-fond: #f4f8fc;
+  --couleur-accent: #2c64b8;
+  --couleur-bordure: #d8e1ec;
+  --couleur-texte-footer: #c3cedd;
+  --bs-primary-focus-ring: #2c64b8;
   --couleur-surface: white;
-  --couleur-bandeau: #0f172a;
+  --couleur-bandeau: #16233a;
 }
 
 /* Mode sombre */
 .sombre {
-  --couleur-principale: #f1f5f9;
-  --couleur-secondaire: #93c5fd;
-  --couleur-texte: #cbd5e1;
-  --couleur-fond: #0f172a;
-  --couleur-accent: #60a5fa;
-  --couleur-bordure: #334155;
-  --couleur-surface: #1e293b;
-  --couleur-bandeau: #020617;
+  --couleur-principale: #f4f8fc;
+  --couleur-secondaire: #a9c7ee;
+  --couleur-texte: #c3cedd;
+  --couleur-fond: #16233a;
+  --couleur-accent: #7aaeeb;
+  --couleur-bordure: #33476a;
+  --couleur-surface: #21324f;
+  --couleur-bandeau: #0d1729;
 }
 
 /* Styles généraux */
