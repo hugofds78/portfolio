@@ -8,6 +8,7 @@ en première année de Bachelor Intelligence Artificielle.
 - Accueil : présentation personnelle, compétences et parcours.
 - Projets : présentation de mes deux projets personnels et du jeu développé en équipe.
 - Contact : coordonnées, liens utiles et formulaire de démonstration.
+- Mode sombre disponible sur toutes les pages.
 
 ## Technologies utilisées
 

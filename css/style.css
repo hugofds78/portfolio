@@ -8,6 +8,20 @@
   --couleur-bordure: #e2e8f0;
   --couleur-texte-footer: #cbd5e1;
   --bs-primary-focus-ring: #2563eb;
+  --couleur-surface: white;
+  --couleur-bandeau: #0f172a;
+}
+
+/* Mode sombre */
+.sombre {
+  --couleur-principale: #f1f5f9;
+  --couleur-secondaire: #93c5fd;
+  --couleur-texte: #cbd5e1;
+  --couleur-fond: #0f172a;
+  --couleur-accent: #60a5fa;
+  --couleur-bordure: #334155;
+  --couleur-surface: #1e293b;
+  --couleur-bandeau: #020617;
 }
 
 /* Styles généraux */
@@ -36,13 +50,13 @@ td {
 }
 
 th {
-  background-color: var(--couleur-principale);
+  background-color: var(--couleur-bandeau);
   color: white;
 }
 
 /* Barre de navigation */
 .navbar {
-  background-color: white;
+  background-color: var(--couleur-surface);
   padding: 20px 30px;
 }
 
@@ -63,6 +77,27 @@ th {
 
 .nav-link:hover {
   color: var(--couleur-accent);
+}
+
+.navbar-toggler {
+  color: var(--couleur-principale);
+}
+
+.drawer {
+  background-color: var(--couleur-surface);
+}
+
+.btn-sombre {
+  background-color: var(--couleur-surface);
+  color: var(--couleur-principale);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 15px;
+}
+
+.btn-sombre:hover {
+  border: 1px solid var(--couleur-accent);
 }
 
 /* Contenu principal et titres */
@@ -111,6 +146,8 @@ h2 {
 }
 
 .card {
+  background-color: var(--couleur-surface);
+  color: var(--couleur-texte);
   border: 1px solid var(--couleur-secondaire);
   border-radius: 10px;
 }
@@ -134,7 +171,7 @@ h2 {
 
 .coordonnees,
 .formulaire-contact {
-  background-color: white;
+  background-color: var(--couleur-surface);
   border: 1px solid var(--couleur-bordure);
   border-radius: 12px;
   padding: 30px;
@@ -171,6 +208,8 @@ h2 {
 }
 
 .formulaire-contact .form-control {
+  background-color: var(--couleur-surface);
+  color: var(--couleur-principale);
   border: 1px solid var(--couleur-texte);
   border-radius: 6px;
   padding: 12px;
@@ -187,7 +226,7 @@ h2 {
 
 /* Pied de page */
 footer {
-  background-color: var(--couleur-principale);
+  background-color: var(--couleur-bandeau);
   color: var(--couleur-texte-footer);
   padding: 30px 20px;
   margin-top: 40px;
@@ -238,7 +277,7 @@ footer a:hover {
 .btn-solid.theme-primary {
   background-color: var(--couleur-secondaire);
   border: 1px solid var(--couleur-secondaire);
-  color: white;
+  color: var(--couleur-fond);
   border-radius: 8px;
   padding: 12px 20px;
   font-size: 15px;
@@ -249,7 +288,7 @@ footer a:hover {
 .btn-solid.theme-primary:hover {
   background-color: var(--couleur-accent);
   border: 1px solid var(--couleur-accent);
-  color: white;
+  color: var(--couleur-fond);
 }
 
 .page-active {
@@ -314,12 +353,12 @@ main a:hover {
 
 .bouton-contact:hover {
   background-color: var(--couleur-secondaire);
-  color: white;
+  color: var(--couleur-fond);
 }
 
 /* Présentation et centres d'intérêt */
 .a-propos {
-  background-color: white;
+  background-color: var(--couleur-surface);
   padding: 30px;
   border-radius: 12px;
 }
@@ -362,7 +401,7 @@ main a:hover {
 }
 
 .competence {
-  background-color: white;
+  background-color: var(--couleur-surface);
   border: 1px solid var(--couleur-bordure);
   border-radius: 10px;
   padding: 20px;
@@ -396,7 +435,7 @@ main a:hover {
 
 #liste-competences {
   margin-top: 25px;
-  background-color: white;
+  background-color: var(--couleur-surface);
   border: 1px solid var(--couleur-bordure);
   border-radius: 10px;
   padding: 20px;
@@ -413,7 +452,7 @@ main a:hover {
 
 /* Projets de la page d'accueil */
 .projets-accueil {
-  background-color: white;
+  background-color: var(--couleur-surface);
   padding: 30px;
   border-radius: 12px;
 }
@@ -446,7 +485,7 @@ main a:hover {
 
 /* Parcours scolaire */
 .parcours {
-  background-color: white;
+  background-color: var(--couleur-surface);
   padding: 30px;
   border-radius: 12px;
 }
@@ -456,7 +495,7 @@ main a:hover {
 }
 
 .tableau-parcours th {
-  background-color: var(--couleur-principale);
+  background-color: var(--couleur-bandeau);
   border: none;
   padding: 15px;
 }
@@ -486,7 +525,7 @@ main a:hover {
 
 /* Contact de la page d'accueil */
 .contact-accueil {
-  background-color: var(--couleur-principale);
+  background-color: var(--couleur-bandeau);
   color: white;
   display: flex;
   flex-direction: column;
@@ -534,7 +573,7 @@ main a:hover {
   display: flex;
   align-items: center;
   gap: 30px;
-  background-color: white;
+  background-color: var(--couleur-surface);
   padding: 30px;
   border-radius: 12px;
   border: 1px solid var(--couleur-bordure);
